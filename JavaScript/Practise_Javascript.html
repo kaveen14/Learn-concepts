@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practise Javascript</title>
+    <!-- <link rel="stylesheet" href="Practise_Javascript.css"> -->
+     <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('DOM fully loaded and parsed');
+        }); 
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('b1').addEventListener('click', function() {
+                alert('Button clicked!');
+                const dateElement = document.getElementById('Date');
+                const currentDate = new Date();
+                dateElement.textContent = ` Current Date: ${currentDate.toLocaleDateString()}`;
+            });
+        });
+     </script>
+    </head>
+<body>
+<button id="b1" Type="button">Click Me</button>
+<p>Click the button to see an alert.<span id="Date"></span></p>
+</body>
+</html>
